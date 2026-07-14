@@ -1,0 +1,4 @@
+pyscard>=2.0.10
+pycryptodome>=3.20.0
+langgraph>=0.2.60
+pytest>=8.0.0

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<jcop.project debug_comp="0" version="2">
+	<package debug_comp="0" exportmap="false" jcop.id="com.example.security">
+		<cunit jcop.id="SecurityApplet.java">
+			<applet jcop.id="SecurityApplet">
+				<aid jcop.id="applet">D07002CA441001</aid>
+			</applet>
+		</cunit>
+		<aid jcop.id="package">D07002CA4410</aid>
+		<version jcop.id="package">1.0</version>
+	</package>
+</jcop.project>

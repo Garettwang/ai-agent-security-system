@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+htmlcov/
+.mypy_cache/
+.ruff_cache/
+
+# Local environments and editors
+.venv/
+venv/
+.idea/
+.vscode/
+
+# Runtime output
+logs/
+*.log
+
+# Java Card generated artifacts and local SDK files
+javacard/bin/
+javacard/build/
+javacard/lib/*.jar
+vendor/
+*.class
+*.cap
+*.exp
+*.jca
+
+# Office temporary files
+~$*.docx
+
+# OS files
+.DS_Store
+Thumbs.db
