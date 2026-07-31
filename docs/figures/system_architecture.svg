@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="620" viewBox="0 0 1180 620">
+  <rect width="1180" height="620" fill="#fff"/>
+  <style>
+    .box{fill:#fff;stroke:#111;stroke-width:2}
+    .gray{fill:#f4f4f4;stroke:#111;stroke-width:2}
+    .text{font-family:"Microsoft YaHei","SimHei",sans-serif;font-size:23px;fill:#111}
+    .small{font-family:"Microsoft YaHei","SimHei",sans-serif;font-size:18px;fill:#111}
+    .title{font-family:"Microsoft YaHei","SimHei",sans-serif;font-size:30px;font-weight:700;fill:#111}
+    .line{stroke:#111;stroke-width:2;fill:none;marker-end:url(#arrow)}
+  </style>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto">
+      <path d="M0,0 L8,3 L0,6 Z" fill="#111"/>
+    </marker>
+  </defs>
+  <text x="410" y="48" class="title">系统架构图</text>
+
+  <rect x="70" y="120" width="170" height="90" class="gray"/>
+  <text x="112" y="156" class="text">AI Agent</text>
+  <text x="94" y="184" class="small">生成工具调用</text>
+
+  <rect x="310" y="120" width="190" height="90" class="box"/>
+  <text x="347" y="156" class="text">Risk Router</text>
+  <text x="340" y="184" class="small">风险分级与路由</text>
+
+  <rect x="570" y="120" width="190" height="90" class="box"/>
+  <text x="610" y="156" class="text">Auth Gate</text>
+  <text x="596" y="184" class="small">认证决策与拦截</text>
+
+  <rect x="830" y="80" width="230" height="90" class="gray"/>
+  <text x="884" y="116" class="text">Java Card</text>
+  <text x="874" y="144" class="small">硬件私钥签名</text>
+
+  <rect x="830" y="230" width="230" height="90" class="gray"/>
+  <text x="878" y="266" class="text">Tool Executor</text>
+  <text x="878" y="294" class="small">执行被授权指令</text>
+
+  <rect x="310" y="350" width="190" height="90" class="box"/>
+  <text x="352" y="386" class="text">Audit Log</text>
+  <text x="332" y="414" class="small">记录命令与签名证据</text>
+
+  <rect x="570" y="350" width="190" height="90" class="box"/>
+  <text x="605" y="386" class="text">Test Suite</text>
+  <text x="598" y="414" class="small">14项链路测试</text>
+
+  <path d="M240 165 L310 165" class="line"/>
+  <path d="M500 165 L570 165" class="line"/>
+  <path d="M760 165 C795 165 795 125 830 125" class="line"/>
+  <path d="M945 170 L945 230" class="line"/>
+  <path d="M760 165 C805 165 805 275 830 275" class="line"/>
+  <path d="M665 210 L665 350" class="line"/>
+  <path d="M570 395 L500 395" class="line"/>
+  <path d="M665 350 C665 300 470 300 405 350" class="line"/>
+
+  <text x="774" y="112" class="small">challenge</text>
+  <text x="785" y="218" class="small">signature</text>
+  <text x="792" y="305" class="small">放行 / 阻断</text>
+</svg>

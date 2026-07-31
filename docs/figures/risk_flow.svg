@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="640" viewBox="0 0 1180 640">
+  <rect width="1180" height="640" fill="#ffffff"/>
+  <style>
+    .box{fill:#fff;stroke:#111;stroke-width:2}
+    .gray{fill:#f3f3f3;stroke:#111;stroke-width:2}
+    .text{font-family:"Microsoft YaHei","SimHei",sans-serif;font-size:24px;fill:#111}
+    .small{font-family:"Microsoft YaHei","SimHei",sans-serif;font-size:18px;fill:#111}
+    .title{font-family:"Microsoft YaHei","SimHei",sans-serif;font-size:30px;font-weight:700;fill:#111}
+    .line{stroke:#111;stroke-width:2;fill:none;marker-end:url(#arrow)}
+  </style>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto">
+      <path d="M0,0 L8,3 L0,6 Z" fill="#111"/>
+    </marker>
+  </defs>
+  <text x="360" y="50" class="title">AI Agent 高危操作风险分级与认证流转</text>
+
+  <rect x="60" y="110" width="190" height="80" class="gray"/>
+  <text x="105" y="145" class="text">Agent</text>
+  <text x="88" y="172" class="small">发起工具调用</text>
+
+  <rect x="330" y="100" width="220" height="100" class="box"/>
+  <text x="382" y="138" class="text">风险识别</text>
+  <text x="360" y="166" class="small">命令 / 路径 / 范围</text>
+  <text x="378" y="190" class="small">异常类型判断</text>
+
+  <rect x="630" y="65" width="180" height="60" class="box"/>
+  <text x="690" y="102" class="text">LOW</text>
+
+  <rect x="630" y="145" width="180" height="60" class="box"/>
+  <text x="672" y="182" class="text">MEDIUM</text>
+
+  <rect x="630" y="225" width="180" height="60" class="box"/>
+  <text x="685" y="262" class="text">HIGH</text>
+
+  <rect x="630" y="305" width="180" height="60" class="box"/>
+  <text x="657" y="342" class="text">CRITICAL</text>
+
+  <rect x="910" y="95" width="190" height="80" class="gray"/>
+  <text x="958" y="130" class="text">默认放行</text>
+  <text x="958" y="158" class="small">记录基础日志</text>
+
+  <rect x="910" y="225" width="190" height="90" class="gray"/>
+  <text x="946" y="260" class="text">硬件认证</text>
+  <text x="936" y="288" class="small">Challenge-Response</text>
+
+  <rect x="910" y="385" width="190" height="90" class="gray"/>
+  <text x="946" y="420" class="text">自动阻断</text>
+  <text x="936" y="448" class="small">记录失败原因</text>
+
+  <rect x="330" y="430" width="220" height="95" class="box"/>
+  <text x="376" y="468" class="text">审计日志</text>
+  <text x="352" y="496" class="small">command / timestamp</text>
+  <text x="363" y="520" class="small">challenge / signature</text>
+
+  <path d="M250 150 L330 150" class="line"/>
+  <path d="M550 150 C590 150 590 95 630 95" class="line"/>
+  <path d="M550 150 L630 175" class="line"/>
+  <path d="M550 150 C590 150 590 255 630 255" class="line"/>
+  <path d="M550 150 C590 150 590 335 630 335" class="line"/>
+  <path d="M810 95 L910 135" class="line"/>
+  <path d="M810 175 L910 135" class="line"/>
+  <path d="M810 255 L910 270" class="line"/>
+  <path d="M810 335 L910 270" class="line"/>
+  <path d="M1005 315 L1005 385" class="line"/>
+  <path d="M910 270 C760 270 700 478 550 478" class="line"/>
+  <path d="M1005 475 C840 575 610 575 550 505" class="line"/>
+
+  <text x="920" y="350" class="small">验签失败 / challenge过期</text>
+  <text x="920" y="536" class="small">所有关键决策进入审计链路</text>
+</svg>

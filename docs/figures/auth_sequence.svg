@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="720" viewBox="0 0 1180 720">
+  <rect width="1180" height="720" fill="#fff"/>
+  <style>
+    .title{font-family:"Microsoft YaHei","SimHei",sans-serif;font-size:30px;font-weight:700;fill:#111}
+    .head{font-family:"Microsoft YaHei","SimHei",sans-serif;font-size:22px;font-weight:700;fill:#111}
+    .text{font-family:"Microsoft YaHei","SimHei",sans-serif;font-size:18px;fill:#111}
+    .box{fill:#f4f4f4;stroke:#111;stroke-width:2}
+    .line{stroke:#111;stroke-width:2;fill:none;marker-end:url(#arrow)}
+    .dash{stroke:#111;stroke-width:1.5;stroke-dasharray:6 6}
+  </style>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto">
+      <path d="M0,0 L8,3 L0,6 Z" fill="#111"/>
+    </marker>
+  </defs>
+  <text x="435" y="45" class="title">Challenge-Response 认证时序图</text>
+
+  <rect x="70" y="80" width="160" height="56" class="box"/>
+  <text x="112" y="116" class="head">Agent</text>
+  <rect x="300" y="80" width="160" height="56" class="box"/>
+  <text x="326" y="116" class="head">Risk Router</text>
+  <rect x="530" y="80" width="160" height="56" class="box"/>
+  <text x="568" y="116" class="head">Auth Gate</text>
+  <rect x="760" y="80" width="160" height="56" class="box"/>
+  <text x="792" y="116" class="head">Java Card</text>
+  <rect x="990" y="80" width="160" height="56" class="box"/>
+  <text x="1016" y="116" class="head">Audit Log</text>
+
+  <line x1="150" y1="136" x2="150" y2="660" class="dash"/>
+  <line x1="380" y1="136" x2="380" y2="660" class="dash"/>
+  <line x1="610" y1="136" x2="610" y2="660" class="dash"/>
+  <line x1="840" y1="136" x2="840" y2="660" class="dash"/>
+  <line x1="1070" y1="136" x2="1070" y2="660" class="dash"/>
+
+  <path d="M150 180 L380 180" class="line"/>
+  <text x="190" y="170" class="text">1. 发起工具调用 command</text>
+
+  <path d="M380 230 L610 230" class="line"/>
+  <text x="416" y="220" class="text">2. 返回风险等级</text>
+
+  <path d="M610 280 L840 280" class="line"/>
+  <text x="646" y="270" class="text">3. 发送 challenge / payload</text>
+
+  <path d="M840 330 L610 330" class="line"/>
+  <text x="655" y="320" class="text">4. 返回 signature</text>
+
+  <path d="M610 380 L610 430" class="line"/>
+  <text x="630" y="410" class="text">5. 验签并决策 allow / block</text>
+
+  <path d="M610 475 L1070 475" class="line"/>
+  <text x="700" y="465" class="text">6. 写入 command / timestamp / challenge / signature</text>
+
+  <path d="M610 540 L150 540" class="line"/>
+  <text x="250" y="530" class="text">7. 返回放行或阻断结果</text>
+
+  <rect x="520" y="590" width="520" height="70" class="box"/>
+  <text x="545" y="620" class="text">默认安全策略：验签失败、challenge过期、通信失败均阻断</text>
+  <text x="545" y="648" class="text">60秒复用仅适用于同一会话、同类风险、同类操作</text>
+</svg>

@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="680" viewBox="0 0 1200 680">
+  <rect width="1200" height="680" fill="#fff"/>
+  <style>
+    .title{font-family:"Microsoft YaHei","SimHei",sans-serif;font-size:30px;font-weight:700;fill:#111}
+    .text{font-family:"Microsoft YaHei","SimHei",sans-serif;font-size:18px;fill:#111}
+    .head{font-family:"Microsoft YaHei","SimHei",sans-serif;font-size:20px;font-weight:700;fill:#111}
+    .cell{fill:#fff;stroke:#111;stroke-width:1.5}
+    .gray{fill:#f2f2f2;stroke:#111;stroke-width:1.5}
+  </style>
+  <text x="430" y="45" class="title">14项核心链路测试覆盖矩阵</text>
+
+  <rect x="80" y="90" width="1040" height="50" class="gray"/>
+  <text x="120" y="122" class="head">测试类别</text>
+  <text x="385" y="122" class="head">覆盖用例</text>
+  <text x="760" y="122" class="head">验证目标</text>
+
+  <rect x="80" y="140" width="250" height="85" class="cell"/>
+  <rect x="330" y="140" width="390" height="85" class="cell"/>
+  <rect x="720" y="140" width="400" height="85" class="cell"/>
+  <text x="120" y="178" class="text">风险分级</text>
+  <text x="360" y="170" class="text">T01 LOW / T02 MEDIUM</text>
+  <text x="360" y="198" class="text">T03-T06 HIGH / CRITICAL</text>
+  <text x="750" y="182" class="text">四级权限模型可落到执行策略</text>
+
+  <rect x="80" y="225" width="250" height="85" class="cell"/>
+  <rect x="330" y="225" width="390" height="85" class="cell"/>
+  <rect x="720" y="225" width="400" height="85" class="cell"/>
+  <text x="120" y="263" class="text">硬件认证</text>
+  <text x="360" y="255" class="text">T03 文件删除 / T04 Shell</text>
+  <text x="360" y="283" class="text">T05 数据库修改</text>
+  <text x="750" y="267" class="text">高危操作需经认证后放行</text>
+
+  <rect x="80" y="310" width="250" height="85" class="cell"/>
+  <rect x="330" y="310" width="390" height="85" class="cell"/>
+  <rect x="720" y="310" width="400" height="85" class="cell"/>
+  <text x="120" y="348" class="text">失败阻断</text>
+  <text x="360" y="340" class="text">T07 签名异常 / T08 过期</text>
+  <text x="360" y="368" class="text">T09 重放 / T10 通信失败</text>
+  <text x="750" y="352" class="text">失败默认安全，不进入放行逻辑</text>
+
+  <rect x="80" y="395" width="250" height="85" class="cell"/>
+  <rect x="330" y="395" width="390" height="85" class="cell"/>
+  <rect x="720" y="395" width="400" height="85" class="cell"/>
+  <text x="120" y="433" class="text">效率优化</text>
+  <text x="360" y="425" class="text">T11 60秒复用</text>
+  <text x="360" y="453" class="text">T12 复用边界失效</text>
+  <text x="750" y="437" class="text">减少重复认证但不越过风险边界</text>
+
+  <rect x="80" y="480" width="250" height="85" class="cell"/>
+  <rect x="330" y="480" width="390" height="85" class="cell"/>
+  <rect x="720" y="480" width="400" height="85" class="cell"/>
+  <text x="120" y="518" class="text">审计与集成</text>
+  <text x="360" y="510" class="text">T13 审计日志生成</text>
+  <text x="360" y="538" class="text">T14 端到端集成链路</text>
+  <text x="750" y="522" class="text">关键字段可追溯，主链路可跑通</text>
+
+  <rect x="150" y="600" width="900" height="45" class="gray"/>
+  <text x="205" y="629" class="head">结论：测试范围内覆盖风险分级、硬件认证、失败阻断、短时复用和审计落盘</text>
+</svg>
